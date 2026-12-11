@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML5 Semantic Layout</title>
+</head>
+<body>
+    <header id="top">
+        <h1>Pranay's Notes</h1>
+        <p>Notes on <span title="HyperText Markup Language">HTML5</span> and web structure.</p>
+    </header>
+    <nav aria-label="Primary Navigation">
+        <a href="#overview">Overview</a> |
+        <a href="#details">Details</a> |
+        <a href="#footer">Footer</a>
+    </nav>
+    <main>
+        <section id="overview">
+            <h2>Overview</h2>
+            <article>
+                <h3>Semantic Elements</h3>
+                <p>Semantic tags clarify page structure for browsers, developers, and assistive tools.</p>
+                <figure>
+                    <img src="my_photo.jpg" alt="Pranay profile photo" width="150" height="150">
+                    <figcaption>Figure: Spider man
+                    </figcaption>
+                </figure>
+            </article>
+        </section>
+        <section id="details">
+            <h2>Additional Details</h2>
+            <div class="info-box">
+                <p>Grouping container for layout blocks.</p>
+            </div>
+        </section>
+        <aside aria-label="Quick Tips">
+            <h3>Quick Tip</h3>
+            <p>Use semantic landmarks like <code>&lt;main&gt;</code> and <code>&lt;nav&gt;</code> for clarity.</p>
+        </aside>
+    </main>
+    <footer id="footer">
+        <p>&copy; 2026 Pranay</p>
+    </footer>
+</body>
+</html>
