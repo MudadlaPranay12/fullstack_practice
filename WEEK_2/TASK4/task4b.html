@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Registration Form</title>
+</head>
+<body>
+    <h1>User Registration Form</h1>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Account Details</legend>
+
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" required aria-required="true">
+            </p>
+
+            <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required aria-required="true">
+            </p>
+
+            <p>
+                <label for="password">Password (min 6 characters):</label><br>
+                <input type="password" id="password" name="password" minlength="6" required aria-required="true">
+            </p>
+
+            <p>
+                <label for="confirm_password">Confirm Password:</label><br>
+                <input type="password" id="confirm_password" name="confirm_password" minlength="6" required aria-required="true">
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Profile &amp; Preferences</legend>
+
+            <p>
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required aria-required="true">
+            </p>
+
+            <p>
+                <span>Gender:</span><br>
+                <input type="radio" id="gender_male" name="gender" value="Male" required aria-required="true">
+                <label for="gender_male">Male</label>
+
+                <input type="radio" id="gender_female" name="gender" value="Female">
+                <label for="gender_female">Female</label>
+
+                <input type="radio" id="gender_other" name="gender" value="Other">
+                <label for="gender_other">Other</label>
+            </p>
+
+            <p>
+                <span>Skills:</span><br>
+                <input type="checkbox" id="skill_html" name="skills" value="HTML">
+                <label for="skill_html">HTML</label>
+
+                <input type="checkbox" id="skill_css" name="skills" value="CSS">
+                <label for="skill_css">CSS</label>
+
+                <input type="checkbox" id="skill_js" name="skills" value="JavaScript">
+                <label for="skill_js">JavaScript</label>
+
+                <input type="checkbox" id="skill_python" name="skills" value="Python">
+                <label for="skill_python">Python</label>
+            </p>
+
+            <p>
+                <label for="country">Country:</label><br>
+                <select id="country" name="country" required aria-required="true">
+                    <option value="">-- Select Country --</option>
+                    <option value="India">India</option>
+                    <option value="UAE">UAE</option>
+                    <option value="United States">United States</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="photo">Profile Photo:</label><br>
+                <input type="file" id="photo" name="photo" accept="image/*">
+            </p>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
